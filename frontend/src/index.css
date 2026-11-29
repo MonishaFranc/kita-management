@@ -1,0 +1,600 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+}
+
+.navbar {
+  background: #263849;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.page-container {
+  padding: 30px;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+.child-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.child-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #2878bd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.children-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.children-table th,
+.children-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.children-table th {
+  background: #e9eef3;
+}
+
+/* ===== MiniHort Main Layout ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8f4;
+  font-family: Arial, sans-serif;
+  color: #344438;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== Sidebar ===== */
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  background: #244b3a;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px;
+  margin-bottom: 55px;
+}
+
+.brand-icon {
+  font-size: 32px;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.brand p {
+  margin: 5px 0 0;
+  color: #c3d7c8;
+  font-size: 12px;
+}
+
+.menu-heading {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #a9c5b2;
+  padding-left: 12px;
+  margin-bottom: 15px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.nav-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #e2eee5;
+  padding: 14px 13px;
+  border-radius: 9px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-item:hover {
+  background: #38634d;
+}
+
+.nav-item.active {
+  background: #dcebdd;
+  color: #244b3a;
+  font-weight: bold;
+}
+
+.nav-icon {
+  width: 24px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  border-top: 1px solid #547461;
+  padding: 20px 10px 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #c3d7c8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ===== Main Content ===== */
+
+.main-content {
+  margin-left: 250px;
+  padding: 35px;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+}
+
+/* ===== Dashboard ===== */
+
+.dashboard {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.welcome-section {
+  background: #e6efe5;
+  padding: 32px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #63836b;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.welcome-section h1 {
+  color: #244b3a;
+  margin: 10px 0;
+  font-size: 29px;
+}
+
+.welcome-section p {
+  color: #637568;
+}
+
+.today-date {
+  color: #45634d;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.section-title {
+  margin-bottom: 20px;
+  color: #344438;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  padding: 23px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  background: #edf4ed;
+}
+
+.stat-card p {
+  margin: 0 0 8px;
+  color: #778278;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #344438;
+}
+
+.stat-card.blue .stat-icon {
+  background: #e9f0fa;
+}
+
+.stat-card.orange .stat-icon {
+  background: #f9efe3;
+}
+
+.stat-card.purple .stat-icon {
+  background: #f1eafa;
+}
+
+/* ===== Attendance Summary ===== */
+
+.attendance-summary {
+  background: white;
+  margin-top: 28px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.attendance-summary h2 {
+  font-size: 19px;
+}
+
+.attendance-numbers {
+  display: flex;
+  gap: 70px;
+  margin-top: 25px;
+}
+
+.attendance-numbers strong {
+  font-size: 28px;
+}
+
+.attendance-numbers p {
+  color: #778278;
+  margin-top: 5px;
+}
+
+.present-dot,
+.absent-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 9px;
+}
+
+.present-dot {
+  background: #4a9b65;
+}
+
+.absent-dot {
+  background: #d87575;
+}
+
+.dashboard-note {
+  font-size: 12px;
+  color: #89938b;
+  margin-top: 20px;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 75px;
+    min-width: 75px;
+    padding: 20px 8px;
+  }
+
+  .brand {
+    justify-content: center;
+    padding: 0;
+    margin-bottom: 35px;
+  }
+
+  .brand h2,
+  .brand p,
+  .menu-heading,
+  .nav-item:not(.active) {
+    font-size: 0;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 14px 5px;
+  }
+
+  .nav-icon {
+    font-size: 20px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 75px;
+    width: calc(100% - 75px);
+    padding: 16px;
+  }
+
+  .welcome-section {
+    display: block;
+    padding: 22px;
+  }
+
+  .today-date {
+    margin-top: 15px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   MiniHort - Elegant Form Styling
+================================= */
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.page-container h1 {
+  color: #244b3a;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.page-container h2 {
+  color: #344b3b;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+/* Forms */
+
+.page-container form {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-container form h2 {
+  width: 100%;
+  margin: 0 0 8px;
+}
+
+.page-container input,
+.page-container select {
+  padding: 12px 14px;
+  border: 1px solid #dce5dc;
+  border-radius: 8px;
+  background: #fcfdfb;
+  color: #344438;
+  font-size: 14px;
+  outline: none;
+  min-width: 150px;
+  transition: 0.2s;
+}
+
+.page-container input:focus,
+.page-container select:focus {
+  border-color: #6b9678;
+  box-shadow: 0 0 0 3px rgba(107, 150, 120, 0.12);
+}
+
+/* Buttons */
+
+.page-container button:not(.nav-item) {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  background: #477a59;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.page-container button:not(.nav-item):hover {
+  background: #315d42;
+  transform: translateY(-1px);
+}
+
+/* Cancel button */
+
+.page-container form + button {
+  background: #e8eee8;
+  color: #385943;
+  margin: -15px 0 25px;
+}
+
+.page-container form + button:hover {
+  background: #dce8dd;
+  color: #244b3a;
+}
+
+/* Tables */
+
+.page-container table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.page-container thead {
+  background: #e8f0e7;
+}
+
+.page-container th {
+  padding: 17px 18px;
+  color: #315b40;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.page-container td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #edf1ec;
+  color: #526357;
+  font-size: 14px;
+  text-align: left;
+}
+
+.page-container tbody tr:nth-child(even) {
+  background: #fafcf9;
+}
+
+.page-container tbody tr:hover {
+  background: #f0f6ef;
+}
+
+.page-container tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Action buttons */
+
+.page-container td button:not(.nav-item) {
+  padding: 8px 15px;
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.page-container td button:last-child {
+  background: #f8e9e7;
+  color: #ad514b;
+}
+
+.page-container td button:last-child:hover {
+  background: #f2d5d2;
+}
+
+/* Responsive tables */
+
+@media (max-width: 700px) {
+  .page-container {
+    padding: 5px;
+  }
+
+  .page-container form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .page-container input,
+  .page-container select {
+    width: 100%;
+  }
+
+  .page-container table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+/* Attendance Form Styling */
+
+.attendance-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.attendance-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #526357;
+}
+
+.attendance-form button {
+  align-self: flex-end;
+}

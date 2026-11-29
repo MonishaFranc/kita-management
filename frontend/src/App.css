@@ -1,0 +1,133 @@
+/* ==============================
+   Global styles
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6fa;
+  color: #263248;
+  font-size: 15px;
+}
+
+/* ==============================
+   Main page navigation
+================================ */
+
+.page-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 30px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e9f0;
+}
+
+/* Navigation buttons */
+
+.nav-button {
+  background-color: #eef2f8;
+  color: #475569;
+  padding: 11px 26px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #dce7f8;
+  color: #1d4ed8;
+}
+
+.nav-button.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.2);
+}
+
+/* ==============================
+   Page content
+================================ */
+
+.page-content {
+  padding: 30px;
+}
+
+/* ==============================
+   Input fields
+================================ */
+
+input,
+select,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid #d5dce7;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* ==============================
+   General buttons
+================================ */
+
+button {
+  font-family: inherit;
+}
+
+/* ==============================
+   Tables
+================================ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #edf2f8;
+  color: #334155;
+  text-align: left;
+  padding: 13px;
+}
+
+td {
+  padding: 13px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* ==============================
+   Responsive design
+================================ */
+
+@media (max-width: 600px) {
+  .page-container {
+    padding: 15px;
+    flex-wrap: wrap;
+  }
+
+  .page-content {
+    padding: 15px;
+  }
+}
